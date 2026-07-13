@@ -1,0 +1,39 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Minimalist Wireless Headphones",
+      "price": 129.99,
+      "category": "Audio",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80"
+    },
+    {
+      "id": "2",
+      "name": "Mechanical Ergonomic Keyboard",
+      "price": 89.5,
+      "category": "Peripherals",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&q=80"
+    },
+    {
+      "id": "4",
+      "name": "Leather Daily Commuter Backpack",
+      "price": 75,
+      "category": "Accessories",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80"
+    },
+    {
+      "id": "1783698792157",
+      "name": "crab toy",
+      "price": 1000000,
+      "category": "Peripherals",
+      "image": "https://m.media-amazon.com/images/I/71amMVR4hGL.jpg"
+    },
+    {
+      "id": "1783699124343",
+      "name": " Probott Bang 600ml",
+      "price": 100000000,
+      "category": "Wearables",
+      "image": "https://probott.com/cdn/shop/files/Artboard1copy61.png?v=1778752379&width=533"
+    }
+  ]
+}
